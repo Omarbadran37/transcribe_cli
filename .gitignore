@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Environment Variables
+.env
+
+# Project Specific
+cache/
+transcription.log
+transcripts/
+.gemini/
+.DS_Store

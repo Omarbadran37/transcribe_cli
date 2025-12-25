@@ -2,6 +2,8 @@
 
 A powerful CLI tool for transcribing podcasts and YouTube videos using Google's Gemini Flash 2.5 model. It supports standard transcription, speaker diarization, and cost-effective batch processing.
 
+**NEW: Brutalist UI Mode** - A glass-box terminal interface with dynamic visualizations for podcast discovery and transcript exploration. See [UI_README.md](UI_README.md) for details.
+
 ## Features
 
 - **YouTube Transcription**: Extract transcripts from YouTube videos.
@@ -10,6 +12,7 @@ A powerful CLI tool for transcribing podcasts and YouTube videos using Google's 
 - **Batch Processing**: Submit large batches of episodes for 50% cost savings (24h turnaround).
 - **Speaker Diarization**: Automatically identify and label different speakers.
 - **Formatting**: Auto-format transcripts into readable Markdown.
+- **🆕 Brutalist UI**: Interactive terminal interface with real-time reasoning traces, speaker timelines, and confidence visualizations.
 
 ## Prerequisites
 
@@ -43,6 +46,25 @@ A powerful CLI tool for transcribing podcasts and YouTube videos using Google's 
     ```
 
 ## Usage
+
+### Interactive UI Mode (Recommended)
+
+Launch the brutalist terminal interface for an interactive experience:
+
+```bash
+# Install UI dependencies first
+pip install -r requirements-ui.txt
+
+# Run the UI
+python run_ui.py
+
+# Or try the demo (no API keys required)
+python demo_ui.py
+```
+
+See [UI_README.md](UI_README.md) for full UI documentation and [UI_ARCHITECTURE.md](UI_ARCHITECTURE.md) for technical details.
+
+### Command-Line Mode
 
 The CLI is accessed via `main.py`.
 

@@ -1,0 +1,266 @@
+/*
+Brutalist UI Stylesheet
+
+Design Principles:
+1. Minimal color (monochrome-first)
+2. Exposed borders and structure
+3. No gradients, shadows, or decoration
+4. Information density over whitespace
+5. System fonts only
+*/
+
+/* Global theme */
+$accent: white;
+$surface: #1a1a1a;
+$text: white;
+$text-muted: #888888;
+$border: white;
+$success: #00ff00;
+$warning: #ffff00;
+$error: #ff0000;
+
+/* Remove all rounded corners (brutalist sharp edges) */
+* {
+    border: none;
+    scrollbar-corner-color: $surface;
+}
+
+/* Main app container */
+Screen {
+    background: $surface;
+    color: $text;
+}
+
+/* Headers */
+Header {
+    background: $accent;
+    color: $surface;
+    height: 3;
+    content-align: center middle;
+    text-style: bold;
+}
+
+/* Footer */
+Footer {
+    background: $surface;
+    color: $text;
+    height: 1;
+    border-top: solid $accent;
+}
+
+/* Input fields (brutalist: exposed, no styling) */
+Input {
+    background: $surface;
+    color: $text;
+    border: solid $accent;
+    height: 3;
+    padding: 0 1;
+}
+
+Input:focus {
+    border: double $accent;
+}
+
+/* Buttons (minimal styling) */
+Button {
+    background: $surface;
+    color: $text;
+    border: solid $accent;
+    height: 3;
+    min-width: 10;
+    text-style: bold;
+}
+
+Button:hover {
+    background: $accent;
+    color: $surface;
+}
+
+Button:focus {
+    border: double $accent;
+}
+
+Button.-primary {
+    background: $accent;
+    color: $surface;
+}
+
+Button.-primary:hover {
+    background: $surface;
+    color: $accent;
+}
+
+/* Containers */
+Container {
+    background: $surface;
+}
+
+/* Vertical/Horizontal containers */
+Vertical {
+    background: transparent;
+}
+
+Horizontal {
+    background: transparent;
+}
+
+/* Static text */
+Static {
+    background: transparent;
+    color: $text;
+}
+
+/* Lists */
+ListView {
+    background: $surface;
+    border: solid $accent;
+}
+
+ListItem {
+    background: $surface;
+    color: $text;
+}
+
+ListItem:hover {
+    background: $accent;
+    color: $surface;
+}
+
+/* Tabs (brutalist: minimal) */
+TabbedContent {
+    background: $surface;
+}
+
+Tabs {
+    background: $surface;
+    border-bottom: solid $accent;
+}
+
+Tab {
+    background: $surface;
+    color: $text;
+    border: none;
+    text-style: bold;
+}
+
+Tab:hover {
+    background: $accent;
+    color: $surface;
+}
+
+Tab.-active {
+    background: $accent;
+    color: $surface;
+}
+
+TabPane {
+    background: $surface;
+}
+
+/* DataTable (brutalist grid) */
+DataTable {
+    background: $surface;
+    color: $text;
+    border: solid $accent;
+}
+
+DataTable > .datatable--header {
+    background: $accent;
+    color: $surface;
+    text-style: bold;
+}
+
+DataTable > .datatable--cursor {
+    background: $accent;
+    color: $surface;
+}
+
+/* Tree (for topic visualization) */
+Tree {
+    background: $surface;
+    border: solid $accent;
+}
+
+Tree > .tree--label {
+    color: $text;
+}
+
+Tree > .tree--cursor {
+    background: $accent;
+    color: $surface;
+}
+
+/* Scrollbars (minimal) */
+Scrollbar {
+    background: $surface;
+    color: $text-muted;
+}
+
+/* Placeholder */
+Placeholder {
+    background: $surface;
+    color: $text-muted;
+    border: dashed $text-muted;
+    height: 5;
+    content-align: center middle;
+}
+
+/* Pretty (for JSON display) */
+Pretty {
+    background: $surface;
+    color: $text;
+    border: solid $accent;
+    padding: 1;
+}
+
+/* Loading indicator (brutalist: ASCII spinner) */
+LoadingIndicator {
+    background: transparent;
+    color: $text;
+}
+
+/* Markdown (minimal styling) */
+Markdown {
+    background: $surface;
+    color: $text;
+}
+
+MarkdownH1 {
+    background: $accent;
+    color: $surface;
+    text-style: bold;
+}
+
+MarkdownH2 {
+    color: $accent;
+    text-style: bold;
+}
+
+/* Error messages */
+.error {
+    color: $error;
+    text-style: bold;
+}
+
+.warning {
+    color: $warning;
+}
+
+.success {
+    color: $success;
+}
+
+/* Glass box transparency indicators */
+.metadata-exposed {
+    color: $text-muted;
+    text-style: italic;
+}
+
+.confidence-low {
+    color: $warning;
+    text-style: dim;
+}
+
+.confidence-high {
+    color: $success;
+}

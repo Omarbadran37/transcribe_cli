@@ -1,0 +1,4 @@
+# UI Dependencies for Brutalist Transcription Interface
+textual>=0.48.0
+rich>=13.7.0
+plotext>=5.2.8
